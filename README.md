@@ -33,6 +33,7 @@ This is my leetcode Repo
 ## Array
 |  |
 | ------- |
+| [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/AJ18-ALT/leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0088-merge-sorted-array](https://github.com/AJ18-ALT/leetcode/tree/master/0088-merge-sorted-array) |
 | [0136-single-number](https://github.com/AJ18-ALT/leetcode/tree/master/0136-single-number) |
 | [0217-contains-duplicate](https://github.com/AJ18-ALT/leetcode/tree/master/0217-contains-duplicate) |
@@ -49,6 +50,7 @@ This is my leetcode Repo
 ## Binary Search
 |  |
 | ------- |
+| [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/AJ18-ALT/leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0069-sqrtx](https://github.com/AJ18-ALT/leetcode/tree/master/0069-sqrtx) |
 ## Newton's Method
 |  |
