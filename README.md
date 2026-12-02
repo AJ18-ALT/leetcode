@@ -38,6 +38,7 @@ This is my leetcode Repo
 | [0136-single-number](https://github.com/AJ18-ALT/leetcode/tree/master/0136-single-number) |
 | [0217-contains-duplicate](https://github.com/AJ18-ALT/leetcode/tree/master/0217-contains-duplicate) |
 | [1470-shuffle-the-array](https://github.com/AJ18-ALT/leetcode/tree/master/1470-shuffle-the-array) |
+| [1572-matrix-diagonal-sum](https://github.com/AJ18-ALT/leetcode/tree/master/1572-matrix-diagonal-sum) |
 ## Hash Table
 |  |
 | ------- |
@@ -85,4 +86,8 @@ This is my leetcode Repo
 |  |
 | ------- |
 | [0206-reverse-linked-list](https://github.com/AJ18-ALT/leetcode/tree/master/0206-reverse-linked-list) |
+## Matrix
+|  |
+| ------- |
+| [1572-matrix-diagonal-sum](https://github.com/AJ18-ALT/leetcode/tree/master/1572-matrix-diagonal-sum) |
 <!---LeetCode Topics End-->
