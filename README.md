@@ -37,6 +37,7 @@ This is my leetcode Repo
 | [0088-merge-sorted-array](https://github.com/AJ18-ALT/leetcode/tree/master/0088-merge-sorted-array) |
 | [0136-single-number](https://github.com/AJ18-ALT/leetcode/tree/master/0136-single-number) |
 | [0217-contains-duplicate](https://github.com/AJ18-ALT/leetcode/tree/master/0217-contains-duplicate) |
+| [0832-flipping-an-image](https://github.com/AJ18-ALT/leetcode/tree/master/0832-flipping-an-image) |
 | [0867-transpose-matrix](https://github.com/AJ18-ALT/leetcode/tree/master/0867-transpose-matrix) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/AJ18-ALT/leetcode/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1470-shuffle-the-array](https://github.com/AJ18-ALT/leetcode/tree/master/1470-shuffle-the-array) |
@@ -65,6 +66,7 @@ This is my leetcode Repo
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/AJ18-ALT/leetcode/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0088-merge-sorted-array](https://github.com/AJ18-ALT/leetcode/tree/master/0088-merge-sorted-array) |
+| [0832-flipping-an-image](https://github.com/AJ18-ALT/leetcode/tree/master/0832-flipping-an-image) |
 | [1768-merge-strings-alternately](https://github.com/AJ18-ALT/leetcode/tree/master/1768-merge-strings-alternately) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/AJ18-ALT/leetcode/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 ## String
@@ -76,6 +78,7 @@ This is my leetcode Repo
 | ------- |
 | [0029-divide-two-integers](https://github.com/AJ18-ALT/leetcode/tree/master/0029-divide-two-integers) |
 | [0136-single-number](https://github.com/AJ18-ALT/leetcode/tree/master/0136-single-number) |
+| [0832-flipping-an-image](https://github.com/AJ18-ALT/leetcode/tree/master/0832-flipping-an-image) |
 ## Linked List
 |  |
 | ------- |
@@ -92,11 +95,13 @@ This is my leetcode Repo
 ## Matrix
 |  |
 | ------- |
+| [0832-flipping-an-image](https://github.com/AJ18-ALT/leetcode/tree/master/0832-flipping-an-image) |
 | [0867-transpose-matrix](https://github.com/AJ18-ALT/leetcode/tree/master/0867-transpose-matrix) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/AJ18-ALT/leetcode/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1572-matrix-diagonal-sum](https://github.com/AJ18-ALT/leetcode/tree/master/1572-matrix-diagonal-sum) |
 ## Simulation
 |  |
 | ------- |
+| [0832-flipping-an-image](https://github.com/AJ18-ALT/leetcode/tree/master/0832-flipping-an-image) |
 | [0867-transpose-matrix](https://github.com/AJ18-ALT/leetcode/tree/master/0867-transpose-matrix) |
 <!---LeetCode Topics End-->
