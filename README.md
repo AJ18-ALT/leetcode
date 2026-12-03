@@ -38,6 +38,7 @@ This is my leetcode Repo
 | [0136-single-number](https://github.com/AJ18-ALT/leetcode/tree/master/0136-single-number) |
 | [0217-contains-duplicate](https://github.com/AJ18-ALT/leetcode/tree/master/0217-contains-duplicate) |
 | [0867-transpose-matrix](https://github.com/AJ18-ALT/leetcode/tree/master/0867-transpose-matrix) |
+| [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/AJ18-ALT/leetcode/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1470-shuffle-the-array](https://github.com/AJ18-ALT/leetcode/tree/master/1470-shuffle-the-array) |
 | [1572-matrix-diagonal-sum](https://github.com/AJ18-ALT/leetcode/tree/master/1572-matrix-diagonal-sum) |
 ## Hash Table
@@ -54,6 +55,7 @@ This is my leetcode Repo
 | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/AJ18-ALT/leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0069-sqrtx](https://github.com/AJ18-ALT/leetcode/tree/master/0069-sqrtx) |
+| [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/AJ18-ALT/leetcode/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 ## Newton's Method
 |  |
 | ------- |
@@ -91,6 +93,7 @@ This is my leetcode Repo
 |  |
 | ------- |
 | [0867-transpose-matrix](https://github.com/AJ18-ALT/leetcode/tree/master/0867-transpose-matrix) |
+| [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/AJ18-ALT/leetcode/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1572-matrix-diagonal-sum](https://github.com/AJ18-ALT/leetcode/tree/master/1572-matrix-diagonal-sum) |
 ## Simulation
 |  |
