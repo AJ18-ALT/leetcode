@@ -37,6 +37,7 @@ This is my leetcode Repo
 | [0088-merge-sorted-array](https://github.com/AJ18-ALT/leetcode/tree/master/0088-merge-sorted-array) |
 | [0136-single-number](https://github.com/AJ18-ALT/leetcode/tree/master/0136-single-number) |
 | [0217-contains-duplicate](https://github.com/AJ18-ALT/leetcode/tree/master/0217-contains-duplicate) |
+| [0867-transpose-matrix](https://github.com/AJ18-ALT/leetcode/tree/master/0867-transpose-matrix) |
 | [1470-shuffle-the-array](https://github.com/AJ18-ALT/leetcode/tree/master/1470-shuffle-the-array) |
 | [1572-matrix-diagonal-sum](https://github.com/AJ18-ALT/leetcode/tree/master/1572-matrix-diagonal-sum) |
 ## Hash Table
@@ -89,5 +90,10 @@ This is my leetcode Repo
 ## Matrix
 |  |
 | ------- |
+| [0867-transpose-matrix](https://github.com/AJ18-ALT/leetcode/tree/master/0867-transpose-matrix) |
 | [1572-matrix-diagonal-sum](https://github.com/AJ18-ALT/leetcode/tree/master/1572-matrix-diagonal-sum) |
+## Simulation
+|  |
+| ------- |
+| [0867-transpose-matrix](https://github.com/AJ18-ALT/leetcode/tree/master/0867-transpose-matrix) |
 <!---LeetCode Topics End-->
