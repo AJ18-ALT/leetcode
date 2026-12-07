@@ -34,6 +34,7 @@ This is my leetcode Repo
 |  |
 | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/AJ18-ALT/leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+| [0064-minimum-path-sum](https://github.com/AJ18-ALT/leetcode/tree/master/0064-minimum-path-sum) |
 | [0088-merge-sorted-array](https://github.com/AJ18-ALT/leetcode/tree/master/0088-merge-sorted-array) |
 | [0136-single-number](https://github.com/AJ18-ALT/leetcode/tree/master/0136-single-number) |
 | [0217-contains-duplicate](https://github.com/AJ18-ALT/leetcode/tree/master/0217-contains-duplicate) |
@@ -98,6 +99,7 @@ This is my leetcode Repo
 ## Matrix
 |  |
 | ------- |
+| [0064-minimum-path-sum](https://github.com/AJ18-ALT/leetcode/tree/master/0064-minimum-path-sum) |
 | [0566-reshape-the-matrix](https://github.com/AJ18-ALT/leetcode/tree/master/0566-reshape-the-matrix) |
 | [0832-flipping-an-image](https://github.com/AJ18-ALT/leetcode/tree/master/0832-flipping-an-image) |
 | [0867-transpose-matrix](https://github.com/AJ18-ALT/leetcode/tree/master/0867-transpose-matrix) |
@@ -109,4 +111,8 @@ This is my leetcode Repo
 | [0566-reshape-the-matrix](https://github.com/AJ18-ALT/leetcode/tree/master/0566-reshape-the-matrix) |
 | [0832-flipping-an-image](https://github.com/AJ18-ALT/leetcode/tree/master/0832-flipping-an-image) |
 | [0867-transpose-matrix](https://github.com/AJ18-ALT/leetcode/tree/master/0867-transpose-matrix) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0064-minimum-path-sum](https://github.com/AJ18-ALT/leetcode/tree/master/0064-minimum-path-sum) |
 <!---LeetCode Topics End-->
