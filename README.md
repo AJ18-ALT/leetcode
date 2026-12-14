@@ -8,6 +8,7 @@ This is my leetcode Repo
 | ------- |
 | [0029-divide-two-integers](https://github.com/AJ18-ALT/leetcode/tree/master/0029-divide-two-integers) |
 | [0069-sqrtx](https://github.com/AJ18-ALT/leetcode/tree/master/0069-sqrtx) |
+| [0258-add-digits](https://github.com/AJ18-ALT/leetcode/tree/master/0258-add-digits) |
 | [0292-nim-game](https://github.com/AJ18-ALT/leetcode/tree/master/0292-nim-game) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/AJ18-ALT/leetcode/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 ## Brainteaser
@@ -109,6 +110,7 @@ This is my leetcode Repo
 ## Simulation
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/AJ18-ALT/leetcode/tree/master/0258-add-digits) |
 | [0566-reshape-the-matrix](https://github.com/AJ18-ALT/leetcode/tree/master/0566-reshape-the-matrix) |
 | [0832-flipping-an-image](https://github.com/AJ18-ALT/leetcode/tree/master/0832-flipping-an-image) |
 | [0867-transpose-matrix](https://github.com/AJ18-ALT/leetcode/tree/master/0867-transpose-matrix) |
@@ -116,4 +118,8 @@ This is my leetcode Repo
 |  |
 | ------- |
 | [0064-minimum-path-sum](https://github.com/AJ18-ALT/leetcode/tree/master/0064-minimum-path-sum) |
+## Number Theory
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/AJ18-ALT/leetcode/tree/master/0258-add-digits) |
 <!---LeetCode Topics End-->
