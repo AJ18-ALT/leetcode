@@ -11,6 +11,7 @@ This is my leetcode Repo
 | [0258-add-digits](https://github.com/AJ18-ALT/leetcode/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/AJ18-ALT/leetcode/tree/master/0263-ugly-number) |
 | [0292-nim-game](https://github.com/AJ18-ALT/leetcode/tree/master/0292-nim-game) |
+| [0367-valid-perfect-square](https://github.com/AJ18-ALT/leetcode/tree/master/0367-valid-perfect-square) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/AJ18-ALT/leetcode/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 ## Brainteaser
 |  |
@@ -60,6 +61,7 @@ This is my leetcode Repo
 | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/AJ18-ALT/leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0069-sqrtx](https://github.com/AJ18-ALT/leetcode/tree/master/0069-sqrtx) |
+| [0367-valid-perfect-square](https://github.com/AJ18-ALT/leetcode/tree/master/0367-valid-perfect-square) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/AJ18-ALT/leetcode/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 ## Newton's Method
 |  |
