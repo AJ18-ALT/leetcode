@@ -11,6 +11,7 @@ This is my leetcode Repo
 | [0258-add-digits](https://github.com/AJ18-ALT/leetcode/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/AJ18-ALT/leetcode/tree/master/0263-ugly-number) |
 | [0292-nim-game](https://github.com/AJ18-ALT/leetcode/tree/master/0292-nim-game) |
+| [0357-count-numbers-with-unique-digits](https://github.com/AJ18-ALT/leetcode/tree/master/0357-count-numbers-with-unique-digits) |
 | [0367-valid-perfect-square](https://github.com/AJ18-ALT/leetcode/tree/master/0367-valid-perfect-square) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/AJ18-ALT/leetcode/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 ## Brainteaser
@@ -121,8 +122,13 @@ This is my leetcode Repo
 |  |
 | ------- |
 | [0064-minimum-path-sum](https://github.com/AJ18-ALT/leetcode/tree/master/0064-minimum-path-sum) |
+| [0357-count-numbers-with-unique-digits](https://github.com/AJ18-ALT/leetcode/tree/master/0357-count-numbers-with-unique-digits) |
 ## Number Theory
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/AJ18-ALT/leetcode/tree/master/0258-add-digits) |
+## Backtracking
+|  |
+| ------- |
+| [0357-count-numbers-with-unique-digits](https://github.com/AJ18-ALT/leetcode/tree/master/0357-count-numbers-with-unique-digits) |
 <!---LeetCode Topics End-->
