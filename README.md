@@ -14,6 +14,7 @@ This is my leetcode Repo
 | [0357-count-numbers-with-unique-digits](https://github.com/AJ18-ALT/leetcode/tree/master/0357-count-numbers-with-unique-digits) |
 | [0367-valid-perfect-square](https://github.com/AJ18-ALT/leetcode/tree/master/0367-valid-perfect-square) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/AJ18-ALT/leetcode/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/AJ18-ALT/leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
 ## Brainteaser
 |  |
 | ------- |
@@ -48,6 +49,7 @@ This is my leetcode Repo
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/AJ18-ALT/leetcode/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1470-shuffle-the-array](https://github.com/AJ18-ALT/leetcode/tree/master/1470-shuffle-the-array) |
 | [1572-matrix-diagonal-sum](https://github.com/AJ18-ALT/leetcode/tree/master/1572-matrix-diagonal-sum) |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/AJ18-ALT/leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -127,6 +129,7 @@ This is my leetcode Repo
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/AJ18-ALT/leetcode/tree/master/0258-add-digits) |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/AJ18-ALT/leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
 ## Backtracking
 |  |
 | ------- |
@@ -147,4 +150,12 @@ This is my leetcode Repo
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/AJ18-ALT/leetcode/tree/master/0094-binary-tree-inorder-traversal) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/AJ18-ALT/leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/AJ18-ALT/leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
 <!---LeetCode Topics End-->
