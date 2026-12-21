@@ -13,6 +13,7 @@ This is my leetcode Repo
 | [0292-nim-game](https://github.com/AJ18-ALT/leetcode/tree/master/0292-nim-game) |
 | [0357-count-numbers-with-unique-digits](https://github.com/AJ18-ALT/leetcode/tree/master/0357-count-numbers-with-unique-digits) |
 | [0367-valid-perfect-square](https://github.com/AJ18-ALT/leetcode/tree/master/0367-valid-perfect-square) |
+| [0371-sum-of-two-integers](https://github.com/AJ18-ALT/leetcode/tree/master/0371-sum-of-two-integers) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/AJ18-ALT/leetcode/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/AJ18-ALT/leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
 ## Brainteaser
@@ -88,6 +89,7 @@ This is my leetcode Repo
 | ------- |
 | [0029-divide-two-integers](https://github.com/AJ18-ALT/leetcode/tree/master/0029-divide-two-integers) |
 | [0136-single-number](https://github.com/AJ18-ALT/leetcode/tree/master/0136-single-number) |
+| [0371-sum-of-two-integers](https://github.com/AJ18-ALT/leetcode/tree/master/0371-sum-of-two-integers) |
 | [0832-flipping-an-image](https://github.com/AJ18-ALT/leetcode/tree/master/0832-flipping-an-image) |
 ## Linked List
 |  |
