@@ -144,14 +144,17 @@ This is my leetcode Repo
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/AJ18-ALT/leetcode/tree/master/0094-binary-tree-inorder-traversal) |
+| [0617-merge-two-binary-trees](https://github.com/AJ18-ALT/leetcode/tree/master/0617-merge-two-binary-trees) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/AJ18-ALT/leetcode/tree/master/0094-binary-tree-inorder-traversal) |
+| [0617-merge-two-binary-trees](https://github.com/AJ18-ALT/leetcode/tree/master/0617-merge-two-binary-trees) |
 ## Binary Tree
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/AJ18-ALT/leetcode/tree/master/0094-binary-tree-inorder-traversal) |
+| [0617-merge-two-binary-trees](https://github.com/AJ18-ALT/leetcode/tree/master/0617-merge-two-binary-trees) |
 ## Euclidean Algorithm
 |  |
 | ------- |
@@ -160,4 +163,8 @@ This is my leetcode Repo
 |  |
 | ------- |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/AJ18-ALT/leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0617-merge-two-binary-trees](https://github.com/AJ18-ALT/leetcode/tree/master/0617-merge-two-binary-trees) |
 <!---LeetCode Topics End-->
