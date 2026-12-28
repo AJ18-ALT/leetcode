@@ -144,16 +144,19 @@ This is my leetcode Repo
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/AJ18-ALT/leetcode/tree/master/0094-binary-tree-inorder-traversal) |
+| [0112-path-sum](https://github.com/AJ18-ALT/leetcode/tree/master/0112-path-sum) |
 | [0617-merge-two-binary-trees](https://github.com/AJ18-ALT/leetcode/tree/master/0617-merge-two-binary-trees) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/AJ18-ALT/leetcode/tree/master/0094-binary-tree-inorder-traversal) |
+| [0112-path-sum](https://github.com/AJ18-ALT/leetcode/tree/master/0112-path-sum) |
 | [0617-merge-two-binary-trees](https://github.com/AJ18-ALT/leetcode/tree/master/0617-merge-two-binary-trees) |
 ## Binary Tree
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/AJ18-ALT/leetcode/tree/master/0094-binary-tree-inorder-traversal) |
+| [0112-path-sum](https://github.com/AJ18-ALT/leetcode/tree/master/0112-path-sum) |
 | [0617-merge-two-binary-trees](https://github.com/AJ18-ALT/leetcode/tree/master/0617-merge-two-binary-trees) |
 ## Euclidean Algorithm
 |  |
@@ -166,5 +169,6 @@ This is my leetcode Repo
 ## Breadth-First Search
 |  |
 | ------- |
+| [0112-path-sum](https://github.com/AJ18-ALT/leetcode/tree/master/0112-path-sum) |
 | [0617-merge-two-binary-trees](https://github.com/AJ18-ALT/leetcode/tree/master/0617-merge-two-binary-trees) |
 <!---LeetCode Topics End-->
