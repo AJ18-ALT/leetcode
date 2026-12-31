@@ -16,6 +16,7 @@ This is my leetcode Repo
 | [0371-sum-of-two-integers](https://github.com/AJ18-ALT/leetcode/tree/master/0371-sum-of-two-integers) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/AJ18-ALT/leetcode/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/AJ18-ALT/leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [3894-traffic-signal-color](https://github.com/AJ18-ALT/leetcode/tree/master/3894-traffic-signal-color) |
 ## Brainteaser
 |  |
 | ------- |
@@ -86,6 +87,7 @@ This is my leetcode Repo
 | ------- |
 | [0058-length-of-last-word](https://github.com/AJ18-ALT/leetcode/tree/master/0058-length-of-last-word) |
 | [1768-merge-strings-alternately](https://github.com/AJ18-ALT/leetcode/tree/master/1768-merge-strings-alternately) |
+| [3894-traffic-signal-color](https://github.com/AJ18-ALT/leetcode/tree/master/3894-traffic-signal-color) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -125,6 +127,7 @@ This is my leetcode Repo
 | [0566-reshape-the-matrix](https://github.com/AJ18-ALT/leetcode/tree/master/0566-reshape-the-matrix) |
 | [0832-flipping-an-image](https://github.com/AJ18-ALT/leetcode/tree/master/0832-flipping-an-image) |
 | [0867-transpose-matrix](https://github.com/AJ18-ALT/leetcode/tree/master/0867-transpose-matrix) |
+| [3894-traffic-signal-color](https://github.com/AJ18-ALT/leetcode/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
