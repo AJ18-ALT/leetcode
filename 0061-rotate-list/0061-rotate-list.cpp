@@ -21,7 +21,7 @@ public:
       k%=n;
       if(k==0) return head;
       temp->next=head;
-      int count=n;
+      int count=n-k;
       ListNode*curr=head;
       for(int i=1;i<count;i++){
         curr=curr->next;
