@@ -76,6 +76,7 @@ This is my leetcode Repo
 |  |
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/AJ18-ALT/leetcode/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0061-rotate-list](https://github.com/AJ18-ALT/leetcode/tree/master/0061-rotate-list) |
 | [0088-merge-sorted-array](https://github.com/AJ18-ALT/leetcode/tree/master/0088-merge-sorted-array) |
 | [0832-flipping-an-image](https://github.com/AJ18-ALT/leetcode/tree/master/0832-flipping-an-image) |
 | [1768-merge-strings-alternately](https://github.com/AJ18-ALT/leetcode/tree/master/1768-merge-strings-alternately) |
@@ -97,6 +98,7 @@ This is my leetcode Repo
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/AJ18-ALT/leetcode/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0021-merge-two-sorted-lists](https://github.com/AJ18-ALT/leetcode/tree/master/0021-merge-two-sorted-lists) |
+| [0061-rotate-list](https://github.com/AJ18-ALT/leetcode/tree/master/0061-rotate-list) |
 | [0092-reverse-linked-list-ii](https://github.com/AJ18-ALT/leetcode/tree/master/0092-reverse-linked-list-ii) |
 | [0206-reverse-linked-list](https://github.com/AJ18-ALT/leetcode/tree/master/0206-reverse-linked-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/AJ18-ALT/leetcode/tree/master/0237-delete-node-in-a-linked-list) |
