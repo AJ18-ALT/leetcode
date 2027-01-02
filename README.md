@@ -62,6 +62,7 @@ This is my leetcode Repo
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/AJ18-ALT/leetcode/tree/master/0088-merge-sorted-array) |
+| [0148-sort-list](https://github.com/AJ18-ALT/leetcode/tree/master/0148-sort-list) |
 | [0217-contains-duplicate](https://github.com/AJ18-ALT/leetcode/tree/master/0217-contains-duplicate) |
 ## Binary Search
 |  |
@@ -80,6 +81,7 @@ This is my leetcode Repo
 | [0019-remove-nth-node-from-end-of-list](https://github.com/AJ18-ALT/leetcode/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0061-rotate-list](https://github.com/AJ18-ALT/leetcode/tree/master/0061-rotate-list) |
 | [0088-merge-sorted-array](https://github.com/AJ18-ALT/leetcode/tree/master/0088-merge-sorted-array) |
+| [0148-sort-list](https://github.com/AJ18-ALT/leetcode/tree/master/0148-sort-list) |
 | [0832-flipping-an-image](https://github.com/AJ18-ALT/leetcode/tree/master/0832-flipping-an-image) |
 | [1768-merge-strings-alternately](https://github.com/AJ18-ALT/leetcode/tree/master/1768-merge-strings-alternately) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/AJ18-ALT/leetcode/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
@@ -103,6 +105,7 @@ This is my leetcode Repo
 | [0021-merge-two-sorted-lists](https://github.com/AJ18-ALT/leetcode/tree/master/0021-merge-two-sorted-lists) |
 | [0061-rotate-list](https://github.com/AJ18-ALT/leetcode/tree/master/0061-rotate-list) |
 | [0092-reverse-linked-list-ii](https://github.com/AJ18-ALT/leetcode/tree/master/0092-reverse-linked-list-ii) |
+| [0148-sort-list](https://github.com/AJ18-ALT/leetcode/tree/master/0148-sort-list) |
 | [0206-reverse-linked-list](https://github.com/AJ18-ALT/leetcode/tree/master/0206-reverse-linked-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/AJ18-ALT/leetcode/tree/master/0237-delete-node-in-a-linked-list) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/AJ18-ALT/leetcode/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
@@ -195,4 +198,12 @@ This is my leetcode Repo
 |  |
 | ------- |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/AJ18-ALT/leetcode/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0148-sort-list](https://github.com/AJ18-ALT/leetcode/tree/master/0148-sort-list) |
+## Merge Sort
+|  |
+| ------- |
+| [0148-sort-list](https://github.com/AJ18-ALT/leetcode/tree/master/0148-sort-list) |
 <!---LeetCode Topics End-->
